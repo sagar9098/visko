@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "550461669955",
+    "project_id": "visko-95dfc",
+    "storage_bucket": "visko-95dfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550461669955:android:3a3dfb70956d4779a4caf6",
+        "android_client_info": {
+          "package_name": "com.example.visko"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "550461669955-5p3ptcpeirujhfsmd00cvt5e6g44r118.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfY08QtIedYBuDncn68g7KebXc5fyxuqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "550461669955-5p3ptcpeirujhfsmd00cvt5e6g44r118.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "550461669955-tc0cjcddg0iucld91u20lnbhv65fq91j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.visko"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
